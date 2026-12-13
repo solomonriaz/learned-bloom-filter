@@ -1,0 +1,84 @@
+{
+  "data": {
+    "keys_phishing_hosts": 84244,
+    "non_keys_train": 67396,
+    "non_keys_validation": 33698,
+    "non_keys_test": 33698
+  },
+  "classic": {
+    "0.02": {
+      "shifted_query_fpr": 0.02015,
+      "bytes": 85743,
+      "measured_fpr": 0.0197
+    },
+    "0.01": {
+      "shifted_query_fpr": 0.01027,
+      "bytes": 100936,
+      "measured_fpr": 0.00923
+    },
+    "0.005": {
+      "shifted_query_fpr": 0.00481,
+      "bytes": 116128,
+      "measured_fpr": 0.00454
+    },
+    "0.001": {
+      "shifted_query_fpr": 0.0008,
+      "bytes": 151403,
+      "measured_fpr": 0.00128
+    }
+  },
+  "learned": {
+    "0.02": {
+      "bytes": 41701,
+      "model_bytes": 4104,
+      "backup_bytes": 37597,
+      "buckets": 4096,
+      "model_fpr_share": 0.25,
+      "keys_in_backup": 34450,
+      "validation_fpr": 0.01965,
+      "measured_fpr": 0.0197,
+      "no_false_negatives": true,
+      "shifted_query_fpr": 0.48579,
+      "vs_classic": 0.486
+    },
+    "0.01": {
+      "bytes": 51460,
+      "model_bytes": 4104,
+      "backup_bytes": 47356,
+      "buckets": 4096,
+      "model_fpr_share": 0.25,
+      "keys_in_backup": 37220,
+      "validation_fpr": 0.00926,
+      "measured_fpr": 0.00899,
+      "no_false_negatives": true,
+      "shifted_query_fpr": 0.38088,
+      "vs_classic": 0.51
+    },
+    "0.005": {
+      "bytes": 62099,
+      "model_bytes": 4104,
+      "backup_bytes": 57995,
+      "buckets": 4096,
+      "model_fpr_share": 0.5,
+      "keys_in_backup": 37220,
+      "validation_fpr": 0.00502,
+      "measured_fpr": 0.00516,
+      "no_false_negatives": true,
+      "shifted_query_fpr": 0.37792,
+      "vs_classic": 0.535
+    },
+    "0.001": {
+      "bytes": 90962,
+      "model_bytes": 4104,
+      "backup_bytes": 86858,
+      "buckets": 4096,
+      "model_fpr_share": 0.5,
+      "keys_in_backup": 43925,
+      "validation_fpr": 0.00086,
+      "measured_fpr": 0.0011,
+      "no_false_negatives": true,
+      "shifted_query_fpr": 0.16054,
+      "vs_classic": 0.601
+    }
+  }
+}
