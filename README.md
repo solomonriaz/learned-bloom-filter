@@ -1,5 +1,7 @@
 # learned-bloom-filter
 
+[![tests](https://github.com/solomonriaz/learned-bloom-filter/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/learned-bloom-filter/actions/workflows/tests.yml)
+
 A classic Bloom filter against a learned one (Kraska et al., 2018, "The
 Case for Learned Index Structures"), both storing a blocklist of 84,244
 known phishing hostnames. The learned filter uses half the memory at the
