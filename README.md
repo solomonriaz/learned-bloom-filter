@@ -8,6 +8,11 @@ known phishing hostnames. The learned filter uses half the memory at the
 same false-positive rate. Then the queries change slightly, and its
 false-positive rate goes from 1% to 38%.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="The learned filter breaks when the queries change. classic, 101 KB 0.9% queries like the training data, 1.0% shifted queries; learned, 51 KB 0.9% queries like the training data, 38.1% shifted queries">
+</picture>
+
 ## The two filters
 
 - **Classic** (`src/bloom.py`): a bit array with k hash positions per key,
